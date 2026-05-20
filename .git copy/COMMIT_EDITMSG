@@ -1,0 +1,16 @@
+final
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch joros
+# Your branch is ahead of 'origin/joros' by 1 commit.
+#   (use "git push" to publish your local commits)
+#
+# Changes to be committed:
+#	new file:   .vscode/settings.json
+#	modified:   js/admin-dashboard.js
+#	modified:   js/dashboard.js
+#	modified:   js/login.js
+#	modified:   js/teacher-dashboard.js
+#

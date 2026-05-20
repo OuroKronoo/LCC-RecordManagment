@@ -1,0 +1,36 @@
+0000000000000000000000000000000000000000 2f8d464e1e16284f47d2f7fe5ca9f524425759a7 John Joros <LENOVO@Lenovo.(none)> 1779176005 +0800	clone: from https://github.com/joros-cybersecdev/LCC_RecordManagement.git
+2f8d464e1e16284f47d2f7fe5ca9f524425759a7 0b4b03367de53a1de9cfe17d8b98318e75a6b51f joros-cybersecdev <jorossaltat.dev@gmail.com> 1779183663 +0800	commit: okay
+0b4b03367de53a1de9cfe17d8b98318e75a6b51f 7d9285856aff1e3470dae2339f8d298d213660b8 joros-cybersecdev <jorossaltat.dev@gmail.com> 1779237674 +0800	commit: ok
+7d9285856aff1e3470dae2339f8d298d213660b8 7d9285856aff1e3470dae2339f8d298d213660b8 joros-cybersecdev <jorossaltat.dev@gmail.com> 1779237798 +0800	checkout: moving from main to joros
+7d9285856aff1e3470dae2339f8d298d213660b8 7d9285856aff1e3470dae2339f8d298d213660b8 joros-cybersecdev <jorossaltat.dev@gmail.com> 1779237819 +0800	checkout: moving from joros to main
+7d9285856aff1e3470dae2339f8d298d213660b8 7d9285856aff1e3470dae2339f8d298d213660b8 joros-cybersecdev <jorossaltat.dev@gmail.com> 1779237823 +0800	checkout: moving from main to joros
+7d9285856aff1e3470dae2339f8d298d213660b8 f8d97f18e06f0775c3b3605989d0ea52801da11d joros-cybersecdev <jorossaltat.dev@gmail.com> 1779250579 +0800	commit: ok
+f8d97f18e06f0775c3b3605989d0ea52801da11d 7d9285856aff1e3470dae2339f8d298d213660b8 joros-cybersecdev <jorossaltat.dev@gmail.com> 1779250836 +0800	checkout: moving from joros to main
+7d9285856aff1e3470dae2339f8d298d213660b8 3b0f0d55287a534a2408da46ccffbb99a4d765fe joros-cybersecdev <jorossaltat.dev@gmail.com> 1779250843 +0800	pull: Fast-forward
+3b0f0d55287a534a2408da46ccffbb99a4d765fe f8d97f18e06f0775c3b3605989d0ea52801da11d joros-cybersecdev <jorossaltat.dev@gmail.com> 1779250855 +0800	checkout: moving from main to joros
+f8d97f18e06f0775c3b3605989d0ea52801da11d 3b0f0d55287a534a2408da46ccffbb99a4d765fe joros-cybersecdev <jorossaltat.dev@gmail.com> 1779250917 +0800	checkout: moving from joros to main
+3b0f0d55287a534a2408da46ccffbb99a4d765fe f8d97f18e06f0775c3b3605989d0ea52801da11d joros-cybersecdev <jorossaltat.dev@gmail.com> 1779250936 +0800	checkout: moving from main to joros
+f8d97f18e06f0775c3b3605989d0ea52801da11d 3b0f0d55287a534a2408da46ccffbb99a4d765fe joros-cybersecdev <jorossaltat.dev@gmail.com> 1779251282 +0800	checkout: moving from joros to main
+3b0f0d55287a534a2408da46ccffbb99a4d765fe 75d501c5844ef266b8756f620fb88c75f9fc917f joros-cybersecdev <jorossaltat.dev@gmail.com> 1779260143 +0800	commit: okay
+75d501c5844ef266b8756f620fb88c75f9fc917f f8d97f18e06f0775c3b3605989d0ea52801da11d joros-cybersecdev <jorossaltat.dev@gmail.com> 1779260156 +0800	checkout: moving from main to joros
+f8d97f18e06f0775c3b3605989d0ea52801da11d 75d501c5844ef266b8756f620fb88c75f9fc917f joros-cybersecdev <jorossaltat.dev@gmail.com> 1779260285 +0800	checkout: moving from joros to main
+75d501c5844ef266b8756f620fb88c75f9fc917f f8d97f18e06f0775c3b3605989d0ea52801da11d joros-cybersecdev <jorossaltat.dev@gmail.com> 1779260307 +0800	checkout: moving from main to joros
+f8d97f18e06f0775c3b3605989d0ea52801da11d 75d501c5844ef266b8756f620fb88c75f9fc917f joros-cybersecdev <jorossaltat.dev@gmail.com> 1779260430 +0800	checkout: moving from joros to main
+75d501c5844ef266b8756f620fb88c75f9fc917f 3b0f0d55287a534a2408da46ccffbb99a4d765fe joros-cybersecdev <jorossaltat.dev@gmail.com> 1779260438 +0800	reset: moving to HEAD~1
+3b0f0d55287a534a2408da46ccffbb99a4d765fe 14f161d8c182ca1900425154cd9d7e9904d87070 joros-cybersecdev <jorossaltat.dev@gmail.com> 1779260455 +0800	commit: ok
+14f161d8c182ca1900425154cd9d7e9904d87070 3b0f0d55287a534a2408da46ccffbb99a4d765fe joros-cybersecdev <jorossaltat.dev@gmail.com> 1779260480 +0800	reset: moving to HEAD~1
+3b0f0d55287a534a2408da46ccffbb99a4d765fe 5ac4e4cb424a660550bcaf3013ff124c746ea995 joros-cybersecdev <jorossaltat.dev@gmail.com> 1779260497 +0800	commit: ok
+5ac4e4cb424a660550bcaf3013ff124c746ea995 f8d97f18e06f0775c3b3605989d0ea52801da11d joros-cybersecdev <jorossaltat.dev@gmail.com> 1779260519 +0800	checkout: moving from main to joros
+f8d97f18e06f0775c3b3605989d0ea52801da11d 5ac4e4cb424a660550bcaf3013ff124c746ea995 joros-cybersecdev <jorossaltat.dev@gmail.com> 1779260540 +0800	checkout: moving from joros to main
+5ac4e4cb424a660550bcaf3013ff124c746ea995 3b0f0d55287a534a2408da46ccffbb99a4d765fe joros-cybersecdev <jorossaltat.dev@gmail.com> 1779260551 +0800	reset: moving to HEAD~1
+3b0f0d55287a534a2408da46ccffbb99a4d765fe ee491e2aba0db4cbbf8b8644e721245d8f0ddf55 joros-cybersecdev <jorossaltat.dev@gmail.com> 1779260653 +0800	reset: moving to HEAD~1
+ee491e2aba0db4cbbf8b8644e721245d8f0ddf55 7d9285856aff1e3470dae2339f8d298d213660b8 joros-cybersecdev <jorossaltat.dev@gmail.com> 1779260685 +0800	reset: moving to HEAD~1
+7d9285856aff1e3470dae2339f8d298d213660b8 7d9285856aff1e3470dae2339f8d298d213660b8 joros-cybersecdev <jorossaltat.dev@gmail.com> 1779260837 +0800	reset: moving to HEAD
+7d9285856aff1e3470dae2339f8d298d213660b8 f8d97f18e06f0775c3b3605989d0ea52801da11d joros-cybersecdev <jorossaltat.dev@gmail.com> 1779260846 +0800	checkout: moving from main to joros
+f8d97f18e06f0775c3b3605989d0ea52801da11d 68e33bcea51d117825e10473dff026c88dbca435 joros-cybersecdev <jorossaltat.dev@gmail.com> 1779260855 +0800	commit: ok
+68e33bcea51d117825e10473dff026c88dbca435 618337daf0c5608e1704ac203807449a31355730 joros-cybersecdev <jorossaltat.dev@gmail.com> 1779261578 +0800	commit: ok
+618337daf0c5608e1704ac203807449a31355730 05ee508e51886922d26245b90784e4f8ae04f599 joros-cybersecdev <jorossaltat.dev@gmail.com> 1779262239 +0800	pull: Fast-forward
+05ee508e51886922d26245b90784e4f8ae04f599 7d9285856aff1e3470dae2339f8d298d213660b8 joros-cybersecdev <jorossaltat.dev@gmail.com> 1779262250 +0800	checkout: moving from joros to main
+7d9285856aff1e3470dae2339f8d298d213660b8 05ee508e51886922d26245b90784e4f8ae04f599 joros-cybersecdev <jorossaltat.dev@gmail.com> 1779262278 +0800	checkout: moving from main to joros
+05ee508e51886922d26245b90784e4f8ae04f599 2c1c399694e33f98fce19bcc0295ac5d33f7c373 OuroKronoo <164846234+OuroKronoo@users.noreply.github.com> 1779280854 +0800	commit: hi
+2c1c399694e33f98fce19bcc0295ac5d33f7c373 3b22745f0ab716f818cd14be3f5057131c9f84f5 OuroKronoo <164846234+OuroKronoo@users.noreply.github.com> 1779282485 +0800	commit: final
